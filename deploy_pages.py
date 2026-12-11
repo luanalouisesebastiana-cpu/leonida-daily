@@ -1,21 +1,16 @@
 #!/usr/bin/env python3
 """Deploy site/dist to Cloudflare Pages project leonida-daily via the
 Muse Cloudflare connector (direct upload flow used by wrangler).
-
-Assets are fetched by the execute JS from the public GitHub repo
-(raw.githubusercontent.com), so each API call stays small regardless
-of image size — fewer approval cards. Push to GitHub BEFORE deploying.
-"""
+Assets embedded in batches (fetch externo no execute retorna 403);
+cada chamada gera um cartão de aprovação."""
 import base64, json, mimetypes, os, subprocess, sys
 sys.path.insert(0, "/tmp/pylibs")
 from blake3 import blake3
 
 DIST = os.path.join(os.path.dirname(__file__), "site", "dist")
-RAW = ("https://raw.githubusercontent.com/luanalouisesebastiana-cpu/"
-       "leonida-daily/main/site/dist")
-manifest, files = {}, []
-for root, _dirs, names in os.walk(DIST):
-    for name in sorted(names):
+manifest, assets = {}, []
+for root, _dirs, files in os.walk(DIST):
+    for name in sorted(files):
         full = os.path.join(root, name)
         rel = "/" + os.path.relpath(full, DIST)
         data = open(full, "rb").read()
@@ -23,19 +18,19 @@ for root, _dirs, names in os.walk(DIST):
         ext = name.rsplit(".", 1)[-1] if "." in name else ""
         key = blake3((b64 + ext).encode()).hexdigest()[:32]
         manifest[rel] = key
-        files.append({"path": rel, "key": key,
-                      "contentType": mimetypes.guess_type(name)[0]
-                      or "application/octet-stream"})
+        assets.append({"key": key, "value": b64,
+                       "metadata": {"contentType":
+                                    mimetypes.guess_type(name)[0]
+                                    or "application/octet-stream"},
+                       "base64": True})
 
 def run_js(js):
     out = subprocess.run(
         ["/opt/hatch/bin/cloudflare", "execute", "--arguments-json",
          json.dumps({"code": js})],
         capture_output=True, text=True, timeout=600)
-    print(out.stdout[-3000:])
-    if out.stderr:
-        print(out.stderr[-500:], file=sys.stderr)
-    if '"isError":true' in out.stdout or out.returncode != 0:
+    print(out.stdout[-2000:], flush=True)
+    if '"isError":true' in out.stdout or '"step":' in out.stdout:
         raise SystemExit("deploy falhou, ver saída acima")
     return out.stdout
 
@@ -46,32 +41,27 @@ TOKEN_JS = """
              "Content-Type":"application/json"};
 """
 
-BATCH = 4
-for i in range(0, len(files), BATCH):
-    batch = files[i:i + BATCH]
+batches, cur, size = [], [], 0
+for a in assets:
+    if size + len(a["value"]) > 90000 and cur:
+        batches.append(cur); cur, size = [], 0
+    cur.append(a); size += len(a["value"])
+if cur:
+    batches.append(cur)
+print(f"{len(assets)} arquivos em {len(batches)} lotes", flush=True)
+
+for i, batch in enumerate(batches):
     js = """
 async () => {
-  const FILES = %s;
-  const RAW = %s;
+  const ASSETS = %s;
   %s
-  const hashes = FILES.map(f => f.key);
+  const hashes = ASSETS.map(a => a.key);
   let r = await fetch("https://api.cloudflare.com/client/v4/pages/assets/check-missing",
     {method:"POST", headers:H, body:JSON.stringify({hashes})});
   let j = await r.json();
   if (!j.success) return {step:"check-missing", status:r.status, j};
   const missing = new Set(j.result);
-  const todo = [];
-  for (const f of FILES) {
-    if (!missing.has(f.key)) continue;
-    const res = await fetch(RAW + f.path);
-    if (!res.ok) return {step:"fetch-github", path:f.path, status:res.status};
-    const buf = new Uint8Array(await res.arrayBuffer());
-    let bin = "";
-    for (let k = 0; k < buf.length; k += 8192)
-      bin += String.fromCharCode.apply(null, buf.subarray(k, k + 8192));
-    todo.push({key:f.key, value:btoa(bin),
-               metadata:{contentType:f.contentType}, base64:true});
-  }
+  const todo = ASSETS.filter(a => missing.has(a.key));
   if (todo.length) {
     r = await fetch("https://api.cloudflare.com/client/v4/pages/assets/upload",
       {method:"POST", headers:H, body:JSON.stringify(todo)});
@@ -82,9 +72,9 @@ async () => {
     {method:"POST", headers:H, body:JSON.stringify({hashes})});
   j = await r.json();
   if (!j.success) return {step:"upsert-hashes", status:r.status, j};
-  return {batch:%d, uploaded:todo.length, total:FILES.length};
+  return {batch:%d, uploaded:todo.length, total:ASSETS.length};
 }
-""" % (json.dumps(batch), json.dumps(RAW), TOKEN_JS, i // BATCH)
+""" % (json.dumps(batch), TOKEN_JS, i)
     run_js(js)
 
 js = """
@@ -99,3 +89,4 @@ async () => {
 }
 """ % json.dumps(manifest)
 run_js(js)
+print("DEPLOY OK")

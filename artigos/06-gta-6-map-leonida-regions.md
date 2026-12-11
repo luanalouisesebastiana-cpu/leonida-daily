@@ -13,7 +13,7 @@ atualizado: 2026-12-11
 **OFFICIAL:** GTA 6 is set in the state of Leonida, split into six official regions: Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia, and Mount Kalaga National Park.
 Rockstar published a free official map on November 19, 2026, so you no longer need fan-made maps to plan a route.
 
-[IMAGEM: hero — official Leonida map overview with the six regions labeled, clean editorial crop, no fan annotations — prompt: "official style open world game map of a Florida-like state, six labeled regions, coastal city, island chain, swamp, industrial port, small town, mountain national park, clean cartography" — alt="GTA 6 map of Leonida with all six official regions" — legenda="Leonida has six official regions. Original illustration, not the official Rockstar map."]
+[IMAGEM: hero — official Leonida map overview with the six regions labeled, clean editorial crop, no fan annotations — prompt: "official style open world game map of a Florida-like state, six labeled regions, coastal city, island chain, swamp, industrial port, small town, mountain national park, clean cartography" — alt="GTA 6 map of Leonida with all six official regions" — legenda="The official Leonida map poster, cropped. Leonida has six official regions. Image: Rockstar Games."]
 
 ## The official map, in 30 seconds
 

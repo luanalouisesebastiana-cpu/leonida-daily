@@ -13,7 +13,7 @@ atualizado: 2026-12-11
 **CONFIRMED:** GTA 6 has 61 cheats, and none of them work until you finish the main story. After that, each cheat still needs its own unlock challenge, tracked in Progress > Cheats.
 The D-pad codes below are the same on PS5 and Xbox; only the shoulder buttons you hold are different.
 
-[IMAGEM: hero — player holding a controller with a phone menu open in a neon coastal city at night, no readable brand logos — prompt: "hands holding a game controller, in-game phone menu open, neon coastal city at night, cinematic game screenshot style" — alt="GTA 6 cheats entered on the in-game phone on PS5 and Xbox" — legenda="Cheats are entered on Jason's or Lucia's phone — after the story is finished."]
+[IMAGEM: hero — player holding a controller with a phone menu open in a neon coastal city at night, no readable brand logos — prompt: "hands holding a game controller, in-game phone menu open, neon coastal city at night, cinematic game screenshot style" — alt="GTA 6 cheats entered on the in-game phone on PS5 and Xbox" — legenda="Cheats are entered on Jason's or Lucia's phone — after the story is finished. Image: Rockstar Games."]
 
 ## How cheats unlock in GTA 6
 

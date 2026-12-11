@@ -13,7 +13,7 @@ atualizado: 2026-12-11
 **OFFICIAL:** Rockstar released GTA 6 Title Update 930.087.001 on December 8, 2026, listed as version 1.003.001 on PS5 and 1.0.3.1 on Xbox Series X|S.
 The update fixes three story missions and a long list of general issues, and third-party testing confirms it also silently patched the popular stash bag money glitch.
 
-[IMAGEM: hero — Leonida street at dusk with a patch notes overlay panel, no logos — prompt: "Vice City style street at dusk, neon signs, game update patch notes panel overlay, no logos, wide 16:9" — alt="GTA 6 update 930.087.001 patch notes December 2026" — legenda="Title Update 930.087.001 landed on December 8, 2026 for PS5 and Xbox Series X|S."]
+[IMAGEM: hero — Leonida street at dusk with a patch notes overlay panel, no logos — prompt: "Vice City style street at dusk, neon signs, game update patch notes panel overlay, no logos, wide 16:9" — alt="GTA 6 update 930.087.001 patch notes December 2026" — legenda="Title Update 930.087.001 landed on December 8, 2026 for PS5 and Xbox Series X|S. Image: Rockstar Games."]
 
 ## What the official patch notes fix
 

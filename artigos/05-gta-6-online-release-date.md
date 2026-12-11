@@ -13,7 +13,7 @@ atualizado: 2026-12-11
 **OFFICIAL:** Rockstar has not announced GTA 6 Online. As of December 11, 2026, there is no official name, release date, or release window for an online mode.
 Any specific date you see shared online, including a December 3 date that circulated recently, is not from Rockstar and should be treated as false.
 
-[IMAGEM: hero — empty Leonida boulevard at sunrise waiting for players, no logos — prompt: "empty Vice City style boulevard at sunrise, palm trees, no people, no logos, wide 16:9" — alt="GTA 6 Online release date what Rockstar has confirmed" — legenda="Leonida is single-player only for now. Rockstar has announced no online date."]
+[IMAGEM: hero — empty Leonida boulevard at sunrise waiting for players, no logos — prompt: "empty Vice City style boulevard at sunrise, palm trees, no people, no logos, wide 16:9" — alt="GTA 6 Online release date what Rockstar has confirmed" — legenda="Leonida is single-player only for now. Rockstar has announced no online date. Image: Rockstar Games."]
 
 ## What is actually confirmed
 

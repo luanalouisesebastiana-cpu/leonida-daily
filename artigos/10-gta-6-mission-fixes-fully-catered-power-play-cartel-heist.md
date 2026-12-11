@@ -13,7 +13,7 @@ atualizado: 2026-12-11
 **OFFICIAL:** The December 8, 2026 update (930.087.001) fixed three story missions that could block progress: Fully Catered, Power Play, and The Cartel Heist.
 If one of those missions trapped you before the patch, update the game first — PS5 version 1.003.001, Xbox version 1.0.3.1 — then replay the mission.
 
-[IMAGEM: hero — two characters planning a heist at a whiteboard in a dim room, map pinned beside it, cinematic game screenshot style, no readable text — prompt: "two characters planning a heist at a whiteboard, map pinned on wall, dim room, cinematic game screenshot, no readable text" — alt="GTA 6 mission fixes for Fully Catered, Power Play and The Cartel Heist" — legenda="Three story missions that could soft-lock progress were fixed on December 8."]
+[IMAGEM: hero — two characters planning a heist at a whiteboard in a dim room, map pinned beside it, cinematic game screenshot style, no readable text — prompt: "two characters planning a heist at a whiteboard, map pinned on wall, dim room, cinematic game screenshot, no readable text" — alt="GTA 6 mission fixes for Fully Catered, Power Play and The Cartel Heist" — legenda="Three story missions that could soft-lock progress were fixed on December 8. Image: Rockstar Games."]
 
 ## The update, briefly
 

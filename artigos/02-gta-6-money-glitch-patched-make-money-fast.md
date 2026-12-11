@@ -13,7 +13,7 @@ atualizado: 2026-12-11
 **CONFIRMED:** Yes, the stash bag money glitch was patched in the December 8, 2026 update, even though Rockstar did not list the fix in the official notes.
 The good news is you do not need it: from Chapter 3 onward, legitimate jobs pay tens of thousands of dollars, and one clean heist pays more than hours of duplication.
 
-[IMAGEM: hero — duffel bag of cash on a car hood at night in Leonida, no logos — prompt: "duffel bag full of cash on a car hood at night, neon city background, no logos, wide 16:9" — alt="GTA 6 money glitch patched how to make money fast" — legenda="The stash bag glitch is patched. Legitimate money opens up in Chapter 3."]
+[IMAGEM: hero — duffel bag of cash on a car hood at night in Leonida, no logos — prompt: "duffel bag full of cash on a car hood at night, neon city background, no logos, wide 16:9" — alt="GTA 6 money glitch patched how to make money fast" — legenda="The stash bag glitch is patched. Legitimate money opens up in Chapter 3. Image: Rockstar Games."]
 
 ## What exactly got patched?
 

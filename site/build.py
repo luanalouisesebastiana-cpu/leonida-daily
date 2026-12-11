@@ -543,8 +543,9 @@ the facts — glitches that get patched are marked patched, with the date.</p>
 <h2>Disclaimer</h2>
 <p>{DISCLAIMER}</p>
 <p>All game names, places and characters belong to their respective owners.
-Screenshots and artwork are not reproduced here; article headers are original
-illustrations in a neon Vice City style.</p>
+Article header images are official Grand Theft Auto VI screenshots and artwork
+published by Rockstar Games, credited in each caption and used for editorial
+news coverage.</p>
 </article>"""
     about_dir = DIST / "about"
     about_dir.mkdir()

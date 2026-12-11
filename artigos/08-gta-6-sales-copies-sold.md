@@ -13,7 +13,7 @@ atualizado: 2026-12-11
 **OFFICIAL:** Take-Two reported 32.5 million units sold before launch, and an estimated $3.79 billion in retail sales on day one. Sony reported more than 39 million unique PS5 players between November 19 and 22.
 Everything above those numbers — including the "near 60 million" headlines — is a third-party **ESTIMATE**, not an official sales figure. This page keeps the two apart.
 
-[IMAGEM: hero — midnight launch crowd outside a game store with a neon coastal city poster in the window, no readable logos — prompt: "midnight game launch crowd outside a store, neon coastal city poster in window, no readable logos, photojournalism style" — alt="GTA 6 sales launch crowd and how many copies sold" — legenda="Launch week broke records. The hard part is knowing which numbers are official."]
+[IMAGEM: hero — midnight launch crowd outside a game store with a neon coastal city poster in the window, no readable logos — prompt: "midnight game launch crowd outside a store, neon coastal city poster in window, no readable logos, photojournalism style" — alt="GTA 6 sales launch crowd and how many copies sold" — legenda="Launch week broke records. The hard part is knowing which numbers are official. Image: Rockstar Games."]
 
 ## The official numbers
 

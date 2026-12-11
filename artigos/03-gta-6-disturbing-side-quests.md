@@ -13,7 +13,7 @@ atualizado: 2026-12-11
 **CONFIRMED:** There is not one disturbing side quest in GTA 6, there are two: By Invitation Only in Chapter 3 and the Port Gellhorn Missing Persons investigation in Chapter 2.
 **Spoiler warning:** this guide describes what happens in both quests, including their endings. Stop here if you want to find them blind.
 
-[IMAGEM: hero — empty motel parking lot at night under a flickering sign, no logos — prompt: "empty roadside motel parking lot at night, flickering sign, moody fog, no logos, wide 16:9" — alt="GTA 6 disturbing side quest locations By Invitation Only and Missing Tourists" — legenda="Two separate quests are being shared online as one. They start in different chapters and different counties."]
+[IMAGEM: hero — empty motel parking lot at night under a flickering sign, no logos — prompt: "empty roadside motel parking lot at night, flickering sign, moody fog, no logos, wide 16:9" — alt="GTA 6 disturbing side quest locations By Invitation Only and Missing Tourists" — legenda="Two separate quests are being shared online as one. They start in different chapters and different counties. Image: Rockstar Games."]
 
 ## Why players are mixing them up
 

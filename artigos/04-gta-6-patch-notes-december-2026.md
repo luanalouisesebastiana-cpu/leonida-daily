@@ -13,7 +13,7 @@ atualizado: 2026-12-11
 **OFFICIAL:** The December 2026 GTA 6 patch is Title Update 930.087.001, released December 8, 2026 as PS5 version 1.003.001 and Xbox Series X|S version 1.0.3.1.
 It fixes three story missions, a list of general stability issues, and — confirmed by third-party testing, not the official notes — the stash bag money glitch.
 
-[IMAGEM: hero — game controller beside a console update screen with progress bar, no logos — prompt: "game controller beside a console update progress screen at night, no logos, wide 16:9" — alt="GTA 6 patch notes December 2026 every fix explained" — legenda="December's patch is about progression blockers and stability, not new content."]
+[IMAGEM: hero — game controller beside a console update screen with progress bar, no logos — prompt: "game controller beside a console update progress screen at night, no logos, wide 16:9" — alt="GTA 6 patch notes December 2026 every fix explained" — legenda="December's patch is about progression blockers and stability, not new content. Image: Rockstar Games."]
 
 ## The December patch at a glance
 

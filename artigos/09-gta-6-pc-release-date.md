@@ -13,7 +13,7 @@ atualizado: 2026-12-11
 **CONFIRMED:** As of December 11, 2026, Rockstar has not announced a PC version of GTA 6. There is no Steam page, no Epic Games Store listing, no Rockstar Launcher listing, and no PC price.
 **RUMOR:** A Q1 2027 window has been reported by one outlet citing anonymous sources. That is a rumor, not a release date.
 
-[IMAGEM: hero — gaming PC setup with a dark monitor showing a neon coastal city wallpaper, keyboard and controller beside it, no readable logos — prompt: "gaming PC desk setup, monitor with neon coastal city wallpaper, keyboard and controller, moody room light, photography" — alt="GTA 6 PC release date status and what is confirmed" — legenda="No official PC version has been announced. Anything with a download button today is not Rockstar."]
+[IMAGEM: hero — gaming PC setup with a dark monitor showing a neon coastal city wallpaper, keyboard and controller beside it, no readable logos — prompt: "gaming PC desk setup, monitor with neon coastal city wallpaper, keyboard and controller, moody room light, photography" — alt="GTA 6 PC release date status and what is confirmed" — legenda="No official PC version has been announced. Anything with a download button today is not Rockstar. Image: Rockstar Games."]
 
 ## What is confirmed
 
