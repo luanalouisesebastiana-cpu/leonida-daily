@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GTA 6 Patch Notes December 2026: Every Fix Explained | Leonida Daily</title>
+<meta name="description" content="OFFICIAL: The December 2026 GTA 6 patch is Title Update 930.087.001, released December 8, 2026 as PS5 version 1.003.001 and Xbox Series X|S version…">
+<link rel="canonical" href="/gta-6-patch-notes-december-2026/">
+<meta property="og:site_name" content="Leonida Daily">
+<meta property="og:type" content="article">
+<meta property="og:title" content="GTA 6 Patch Notes December 2026: Every Fix Explained | Leonida Daily">
+<meta property="og:description" content="OFFICIAL: The December 2026 GTA 6 patch is Title Update 930.087.001, released December 8, 2026 as PS5 version 1.003.001 and Xbox Series X|S version…">
+<meta property="og:url" content="https://leonidadaily.pages.dev/gta-6-patch-notes-december-2026/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b1226'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-size='36' font-weight='900' fill='%2322d3ee' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --bg:#0a0e17;--bg2:#0f1524;--card:#131b2e;--card2:#182238;
+  --ink:#eef2f8;--muted:#9fb0c7;--faint:#6b7d99;--line:#233152;
+  --cyan:#22d3ee;--pink:#f472b6;--amber:#fbbf24;--green:#34d399;--red:#fb7185;
+  --serif:Georgia,'Times New Roman',serif;
+  --sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;
+  -webkit-font-smoothing:antialiased}
+a{color:var(--cyan);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+/* ---------- topbar / masthead ---------- */
+.topbar{background:#060a13;border-bottom:1px solid var(--line);font-size:.78rem;color:var(--muted)}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:7px;padding-bottom:7px}
+.topbar .live{color:var(--pink);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.masthead{background:linear-gradient(120deg,#0b1226 0%,#101a3a 45%,#2a1140 100%);
+  border-bottom:3px solid transparent;
+  border-image:linear-gradient(90deg,var(--cyan),var(--pink),var(--amber)) 1;
+  padding:34px 0 26px;text-align:center}
+.masthead .kicker{font-size:.72rem;letter-spacing:.42em;text-transform:uppercase;color:var(--cyan);font-weight:700}
+.masthead h1,.masthead .brand{font-family:var(--serif);font-size:clamp(2.4rem,7vw,4.2rem);
+  line-height:1.05;font-weight:900;letter-spacing:.01em;color:#fff;margin:6px 0 8px}
+.masthead .brand a{color:#fff}
+.masthead .brand a:hover{text-decoration:none}
+.masthead .brand .daily{background:linear-gradient(90deg,var(--cyan),var(--pink));
+  -webkit-background-clip:text;background-clip:text;color:transparent}
+.masthead p{color:var(--muted);font-size:.98rem;max-width:640px;margin:0 auto}
+nav.mainnav{background:var(--bg2);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+nav.mainnav .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+nav.mainnav a{color:var(--ink);font-size:.86rem;font-weight:600;letter-spacing:.04em;
+  text-transform:uppercase;padding:12px 14px;white-space:nowrap}
+nav.mainnav a:hover{color:var(--cyan);text-decoration:none}
+/* ---------- seals ---------- */
+.seal{display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.12em;
+  padding:3px 9px;border-radius:999px;text-transform:uppercase;vertical-align:middle}
+.seal-official{background:rgba(52,211,153,.16);color:var(--green);border:1px solid var(--green)}
+.seal-confirmed{background:rgba(251,191,36,.14);color:var(--amber);border:1px solid var(--amber)}
+.seal-rumor{background:rgba(251,113,133,.14);color:var(--red);border:1px solid var(--red)}
+.cat{font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan)}
+.meta{font-size:.82rem;color:var(--faint)}
+/* ---------- home ---------- */
+.lead{display:grid;grid-template-columns:1fr;gap:26px;padding:34px 0 8px}
+@media(min-width:860px){.lead{grid-template-columns:1.9fr 1fr}}
+.lead-card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.hero-art{min-height:230px;display:flex;align-items:flex-end;padding:22px;position:relative;
+  background:
+   radial-gradient(600px 240px at 85% -10%,hsla(var(--h,187),95%,65%,.55),transparent 60%),
+   radial-gradient(500px 260px at 0% 110%,hsla(calc(var(--h,187) + 130),90%,60%,.45),transparent 60%),
+   linear-gradient(135deg,#0d1730,#1a0f33)}
+.hero-art .sun{position:absolute;right:34px;top:26px;width:74px;height:74px;border-radius:50%;
+  background:linear-gradient(180deg,#fde68a,#f472b6);opacity:.9;
+  box-shadow:0 0 44px rgba(244,114,182,.65)}
+.hero-art .skyline{position:absolute;left:0;right:0;bottom:0;height:64px;opacity:.55;
+  background:repeating-linear-gradient(90deg,#05080f 0 26px,transparent 26px 34px),
+             repeating-linear-gradient(90deg,transparent 0 12px,#05080f 12px 44px,transparent 44px 58px);
+  -webkit-mask-image:linear-gradient(180deg,transparent,#000 55%);mask-image:linear-gradient(180deg,transparent,#000 55%)}
+.hero-art figcaption,.hero-art .cap{position:relative;color:#dbe7f5;font-size:.85rem;max-width:85%}
+.lead-body{padding:24px 26px 28px}
+.lead-body h2{font-family:var(--serif);font-size:clamp(1.55rem,3.4vw,2.3rem);line-height:1.18;margin:10px 0}
+.lead-body h2 a{color:#fff}
+.lead-body p{color:var(--muted)}
+.latest{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.latest h3{font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--pink);
+  border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:6px}
+.latest ol{list-style:none;counter-reset:lat}
+.latest li{counter-increment:lat;padding:11px 0;border-bottom:1px solid rgba(35,49,82,.55)}
+.latest li:last-child{border-bottom:none}
+.latest li::before{content:counter(lat);font-family:var(--serif);font-weight:900;
+  color:var(--cyan);margin-right:10px}
+.latest a{color:var(--ink);font-weight:600;font-size:.95rem}
+.section-head{display:flex;align-items:baseline;gap:14px;margin:38px 0 18px}
+.section-head h2{font-family:var(--serif);font-size:1.6rem;color:#fff}
+.section-head::after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;grid-template-columns:1fr;gap:20px;padding-bottom:8px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+@media(min-width:980px){.grid{grid-template-columns:1fr 1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:var(--cyan)}
+.card .thumb{height:118px;position:relative;
+  background:
+   radial-gradient(340px 150px at 88% -20%,hsla(var(--h,187),95%,65%,.6),transparent 60%),
+   radial-gradient(300px 160px at 0% 120%,hsla(calc(var(--h,187) + 130),90%,60%,.5),transparent 60%),
+   linear-gradient(135deg,#0d1730,#1a0f33)}
+.card .thumb .seal{position:absolute;left:14px;bottom:12px;background:rgba(6,10,19,.82)}
+.card .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{font-family:var(--serif);font-size:1.18rem;line-height:1.3}
+.card h3 a{color:#fff}
+.card p{color:var(--muted);font-size:.92rem;flex:1}
+.legend{background:var(--bg2);border:1px solid var(--line);border-radius:14px;
+  padding:24px 26px;margin:36px 0 46px}
+.legend h2{font-family:var(--serif);color:#fff;margin-bottom:12px}
+.legend ul{list-style:none;display:grid;gap:10px;color:var(--muted);font-size:.94rem}
+@media(min-width:760px){.legend ul{grid-template-columns:1fr 1fr 1fr}}
+/* ---------- article ---------- */
+article.post{max-width:760px;margin:0 auto;padding:34px 20px 10px}
+.crumbs{font-size:.82rem;color:var(--faint);margin-bottom:16px}
+.crumbs a{color:var(--muted)}
+.post h1{font-family:var(--serif);font-size:clamp(1.9rem,5vw,2.9rem);line-height:1.15;color:#fff;margin:12px 0 14px}
+.byline{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;color:var(--muted);
+  font-size:.88rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+  padding:12px 0;margin-bottom:24px}
+.post .hero-art{border-radius:14px;margin-bottom:8px;min-height:260px}
+.post figure{margin-bottom:26px}
+.post figcaption{font-size:.82rem;color:var(--faint);padding:9px 2px 0}
+.post .lede{font-size:1.14rem;color:#d7e2f0;line-height:1.65}
+.post p{margin:0 0 17px;color:#c9d6e8;font-size:1.03rem}
+.post h2{font-family:var(--serif);color:#fff;font-size:1.55rem;line-height:1.25;margin:34px 0 13px}
+.post h3{color:#fff;font-size:1.15rem;margin:26px 0 10px}
+.post ul,.post ol{margin:0 0 18px 22px;color:#c9d6e8}
+.post li{margin-bottom:8px}
+.post hr{border:none;border-top:1px solid var(--line);margin:30px 0}
+.post table{width:100%;border-collapse:collapse;margin:0 0 22px;font-size:.93rem;display:block;overflow-x:auto}
+.post th,.post td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top}
+.post th{background:var(--card2);color:#fff}
+.post tr:nth-child(even) td{background:rgba(19,27,46,.6)}
+.post code{background:var(--card2);padding:1px 6px;border-radius:5px;font-size:.92em}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:30px 0 6px}
+.tags span{font-size:.78rem;color:var(--muted);border:1px solid var(--line);
+  border-radius:999px;padding:4px 11px}
+.related{max-width:1140px;margin:10px auto 0;padding:0 20px 44px}
+/* ---------- footer ---------- */
+footer{background:#060a13;border-top:1px solid var(--line);margin-top:20px;padding:34px 0 40px}
+footer .brand{font-family:var(--serif);font-size:1.5rem;color:#fff;font-weight:900}
+footer p{color:var(--faint);font-size:.86rem;max-width:760px;margin-top:10px}
+footer nav{margin-top:14px;display:flex;gap:18px;flex-wrap:wrap}
+footer nav a{color:var(--muted);font-size:.88rem}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "GTA 6 Patch Notes December 2026: Every Fix Explained", "description": "OFFICIAL: The December 2026 GTA 6 patch is Title Update 930.087.001, released December 8, 2026 as PS5 version 1.003.001 and Xbox Series X|S version\u2026", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "author": {"@type": "Organization", "name": "Leonida Daily Staff"}, "publisher": {"@type": "Organization", "name": "Leonida Daily"}, "mainEntityOfPage": "https://leonidadaily.pages.dev/gta-6-patch-notes-december-2026/", "articleSection": "GTA 6 News", "keywords": "GTA 6 patch notes December 2026, GTA 6 update December 8, GTA 6 fixes, Fully Catered, Power Play, Cartel Heist"}</script>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap"><span>Friday, December 11, 2026</span>
+<span><span class="live">● Leonida</span> &nbsp;Unofficial GTA 6 coverage</span></div></div>
+<header class="masthead"><div class="wrap">
+<div class="kicker">Vice City · Leonida Keys · Grassrivers</div>
+<div class="brand"><a href="/">Leonida <span class="daily">Daily</span></a></div>
+<p>GTA 6 news, guides, money and cheats — every claim labeled.</p>
+</div></header>
+<nav class="mainnav"><div class="wrap">
+<a href="/">Home</a><a href="/#news">News</a><a href="/#guides">Guides</a>
+<a href="/#money">Money &amp; Cheats</a><a href="/about/">About</a>
+</div></nav>
+<main>
+<article class="post">
+<div class="crumbs"><a href="/">Home</a> / GTA 6 News</div>
+<div><span class="seal seal-official">OFFICIAL</span> <span class="cat">GTA 6 News</span></div>
+<h1>GTA 6 Patch Notes December 2026: Every Fix Explained</h1>
+<div class="byline"><span>By <strong>Leonida Daily Staff</strong></span>
+<span>Updated December 11, 2026</span></div>
+<p class="lede"><strong>OFFICIAL:</strong> The December 2026 GTA 6 patch is Title Update 930.087.001, released December 8, 2026 as PS5 version 1.003.001 and Xbox Series X|S version 1.0.3.1. It fixes three story missions, a list of general stability issues, and — confirmed by third-party testing, not the official notes — the stash bag money glitch.</p>
+<figure><div class="hero-art" style="--h:187" role="img" aria-label="GTA 6 patch notes December 2026 every fix explained"><span class="sun"></span><span class="skyline"></span></div><figcaption>December&#x27;s patch is about progression blockers and stability, not new content.</figcaption></figure>
+<h2>The December patch at a glance</h2>
+<p>GTA 6 launched November 19, 2026 as a single-player game on PS5 and Xbox Series X|S. December&#x27;s patch prioritizes progression blockers and save safety. There is no new content, no new vehicles, and no online mode in it.</p>
+<h2>Mission fixes, explained</h2>
+<p><strong>Fully Catered (Chapter 4).</strong> Two separate bugs: the mission could be listed twice, and finishing it could crash the game. A crash on completion is the worst kind of bug because it punishes you for succeeding. Both are fixed officially.</p>
+<p><strong>Power Play (Chapter 4).</strong> Objectives that required photographing items or flipping a whiteboard could fail to register, leaving you standing in front of the correct object with no prompt that works. The interaction is fixed, which removes a genuine soft-lock risk in the middle of the story.</p>
+<p><strong>The Cartel Heist (Chapter 3).</strong> If you died during the mission, the explosive bags could be missing from the van afterward, making the objective impossible to complete on that attempt. The bags now persist correctly. This one matters beyond convenience: guides report the Cartel Heist pays around $100,000, and up to $150,000 for a perfect run, so a bug that forced restarts was also a bug that taxed your biggest early payday.</p>
+<h2>General fixes, explained</h2>
+<p>The rest of the official list is quality-of-life and stability work:</p>
+<ul><li><strong>Autosaves</strong> improved, reducing the risk of losing progress.</li><li><strong>Clipping through the map</strong> while using the in-game phone is fixed.</li><li><strong>Wanted level</strong> behavior corrected, so police attention applies as intended.</li><li><strong>Player models</strong> merging or turning invisible are fixed.</li><li><strong>Joey&#x27;s Mod Shop</strong> no longer traps you in the shop.</li><li><strong>Heat haze graphics</strong> and <strong>LOD pop-in</strong> improved.</li><li><strong>Store page links</strong> and <strong>in-game text</strong> errors corrected across languages.</li></ul>
+<p>Autosave reliability in particular protects every hour you have already played.</p>
+<h2>The unlisted fix everyone is talking about</h2>
+<p><strong>CONFIRMED by third-party testing:</strong> the stash bag money duplication glitch stopped working after this update. GamesRadar+ and VICE tested it on the new version and reported the duplication no longer happens. Rockstar did not mention it in the notes, so we do not label it OFFICIAL.</p>
+<p>A replacement method, Hand Over Bag, was reported working December 9-10. Expect the same silent treatment. Earn legitimately instead: <a href="/gta-6-money-glitch-patched-make-money-fast/">GTA 6 Money Glitch Patched? How to Make Money Fast Now</a>.</p>
+<h2>What December&#x27;s patch does not do</h2>
+<p>It does not add GTA Online. As of December 11, 2026, Rockstar has not announced a name, date, or release window for an online mode for GTA 6, and nothing was announced at The Game Awards on December 10. Any December date for online that you see shared online should be treated as false until Rockstar says otherwise. We track exactly what is official, reported, and rumor here: <a href="/gta-6-online-release-date/">GTA 6 Online Release Date: What Rockstar Has Confirmed</a>.</p>
+<h2>Should you update now?</h2>
+<p>Yes. If you are in Chapter 3 or Chapter 4, the mission fixes alone justify it. If you finished the story, the autosave, clipping, and model fixes still protect your free-roam save. Verify your version after installing — 1.003.001 on PS5, 1.0.3.1 on Xbox — and if an old mission bug persists, reload a save from before that mission, because some progression states are stored in the save itself.</p>
+<h2>FAQ</h2>
+<p><strong>What is the latest GTA 6 patch in December 2026?</strong> Title Update 930.087.001, released December 8, 2026. PS5 version 1.003.001, Xbox Series X|S version 1.0.3.1.</p>
+<p><strong>What are the biggest fixes?</strong> Fully Catered duplication and crash, Power Play photo and whiteboard interactions, and The Cartel Heist explosive bags disappearing after death.</p>
+<p><strong>Was the money glitch officially patched?</strong> Rockstar did not list it. GamesRadar+ and VICE confirmed by testing that stash bag duplication no longer works, so it is labeled CONFIRMED, not OFFICIAL.</p>
+<p><strong>Does the December patch add online or new content?</strong> No. It is a single-player stability and progression patch with no announced online mode or new content.</p>
+<h2>Sources</h2>
+<ul><li><a href="https://theleonida.com/news/gta-6-update-1-003-001-patch-notes-money-glitch" rel="noopener" target="_blank">https://theleonida.com/news/gta-6-update-1-003-001-patch-notes-money-glitch</a></li><li><a href="https://talkwithtech.com/gta-6-update-patch-notes-december-8/" rel="noopener" target="_blank">https://talkwithtech.com/gta-6-update-patch-notes-december-8/</a></li></ul>
+<hr>
+<p><em>Leonida Daily is an unofficial fan site, not affiliated with Rockstar Games or Take-Two Interactive. Official fixes are summarized from the sources above; the money glitch closure is labeled CONFIRMED because it rests on third-party testing, not a Rockstar statement.</em></p>
+<div class="tags"><span>GTA 6 patch notes December 2026</span><span>GTA 6 update December 8</span><span>GTA 6 fixes</span><span>Fully Catered</span><span>Power Play</span><span>Cartel Heist</span></div>
+</article>
+<section class="related"><div class="section-head"><h2>More from Leonida Daily</h2></div><div class="grid"><article class="card">
+<div class="thumb" style="--h:187"><span class="seal seal-official">OFFICIAL</span></div>
+<div class="body">
+<div><span class="cat">GTA 6 News</span>
+<span class="meta"> · December 11, 2026</span></div>
+<h3><a href="/gta-6-update-930-087-001-patch-notes/">GTA 6 Update 930.087.001: Money Glitch Patched, Full Patch Notes</a></h3>
+<p>OFFICIAL: Rockstar released GTA 6 Title Update 930.087.001 on December 8, 2026, listed as version 1.003.001 on PS5 and 1.0.3.1 on Xbox Series X|S. The…</p>
+</div></article><article class="card">
+<div class="thumb" style="--h:187"><span class="seal seal-rumor">RUMOR</span></div>
+<div class="body">
+<div><span class="cat">GTA 6 News</span>
+<span class="meta"> · December 11, 2026</span></div>
+<h3><a href="/gta-6-online-release-date/">GTA 6 Online Release Date: What Rockstar Has Confirmed</a></h3>
+<p>OFFICIAL: Rockstar has not announced GTA 6 Online. As of December 11, 2026, there is no official name, release date, or release window for an online mode…</p>
+</div></article><article class="card">
+<div class="thumb" style="--h:42"><span class="seal seal-confirmed">CONFIRMED</span></div>
+<div class="body">
+<div><span class="cat">Money &amp; Cheats</span>
+<span class="meta"> · December 11, 2026</span></div>
+<h3><a href="/gta-6-money-glitch-patched-make-money-fast/">GTA 6 Money Glitch Patched? How to Make Money Fast Now</a></h3>
+<p>CONFIRMED: Yes, the stash bag money glitch was patched in the December 8, 2026 update, even though Rockstar did not list the fix in the official notes…</p>
+</div></article></div></section></main>
+<footer><div class="wrap">
+<div class="brand">Leonida Daily</div>
+<p>Leonida Daily is an unofficial fan site, not affiliated with Rockstar Games or Take-Two Interactive. GTA and Grand Theft Auto are trademarks of Take-Two Interactive.</p>
+<p>Every story is labeled OFFICIAL, CONFIRMED or RUMOR, with sources linked in the article.</p>
+<nav><a href="/">Home</a><a href="/about/">About</a><a href="/sitemap.xml">Sitemap</a></nav>
+</div></footer>
+
+</body>
+</html>

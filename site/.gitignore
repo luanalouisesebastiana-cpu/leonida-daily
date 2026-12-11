@@ -1,0 +1,6 @@
+# dist/ is committed on purpose for the first Cloudflare Pages deploy.
+# Once Pages builds from source (build command: python3 build.py),
+# uncomment the next line and stop committing it.
+# dist/
+__pycache__/
+.DS_Store
