@@ -41,6 +41,26 @@ TOKEN_JS = """
              "Content-Type":"application/json"};
 """
 
+# 1 chamada só para saber o que falta (hashes são pequenos);
+# depois sobe só os faltantes. Reduz os cartões de aprovação.
+js = """
+async () => {
+  %s
+  const hashes = %s;
+  const r = await fetch("https://api.cloudflare.com/client/v4/pages/assets/check-missing",
+    {method:"POST", headers:H, body:JSON.stringify({hashes})});
+  const j = await r.json();
+  if (!j.success) return {step:"check-missing", status:r.status, j};
+  return {missing: j.result};
+}
+""" % (TOKEN_JS, json.dumps([a["key"] for a in assets]))
+out = run_js(js)
+import re
+m = re.search(r'"missing":\s*\[([^\]]*)\]', out.replace('\\"', '"'))
+missing = set(re.findall(r'[0-9a-f]{32}', m.group(1))) if m else set()
+assets = [a for a in assets if a["key"] in missing]
+print(f"{len(assets)} arquivos faltando para subir", flush=True)
+
 batches, cur, size = [], [], 0
 for a in assets:
     if size + len(a["value"]) > 90000 and cur:
