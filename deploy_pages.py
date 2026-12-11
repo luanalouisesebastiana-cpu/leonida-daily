@@ -38,10 +38,10 @@ TOKEN_JS = """
              "Content-Type":"application/json"};
 """
 
-# upload assets in ~55KB batches
+# upload assets in ~100KB batches
 batches, cur, size = [], [], 0
 for a in assets:
-    if size + len(a["value"]) > 55000 and cur:
+    if size + len(a["value"]) > 100000 and cur:
         batches.append(cur); cur, size = [], 0
     cur.append(a); size += len(a["value"])
 if cur:
