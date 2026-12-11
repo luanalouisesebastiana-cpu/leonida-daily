@@ -16,6 +16,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 ARTIGOS = ROOT.parent / "artigos"
 DIST = ROOT / "dist"
+ASSETS = ROOT / "assets"
 
 SITE_NAME = "Leonida Daily"
 SITE_TAGLINE = "GTA 6 news, guides, money and cheats — every claim labeled."
@@ -118,6 +119,11 @@ nav.mainnav a:hover{color:var(--cyan);text-decoration:none}
    radial-gradient(300px 160px at 0% 120%,hsla(calc(var(--h,187) + 130),90%,60%,.5),transparent 60%),
    linear-gradient(135deg,#0d1730,#1a0f33)}
 .card .thumb .seal{position:absolute;left:14px;bottom:12px;background:rgba(6,10,19,.82)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:14px}
+.lead-card .hero-img{border-radius:0}
+.lead-hero{position:relative}
+.lead-hero .seal{position:absolute;left:18px;bottom:16px;background:rgba(6,10,19,.82)}
 .card .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
 .card h3{font-family:var(--serif);font-size:1.18rem;line-height:1.3}
 .card h3 a{color:#fff}
@@ -211,14 +217,24 @@ def inline(md, title_to_slug):
 IMG_RE = re.compile(r'\[IMAGEM:[^\]]*?alt="([^"]*)"[^\]]*?legenda="([^"]*)"[^\]]*\]')
 
 
-def hero_html(alt, legenda, hue):
+def asset_rel(slug):
+    """Caminho público da imagem do artigo, ou None se ainda não gerada."""
+    return f"/assets/{slug}.jpg" if (ASSETS / f"{slug}.jpg").exists() else None
+
+
+def hero_html(alt, legenda, hue, slug=None):
+    src = asset_rel(slug) if slug else None
+    if src:
+        return (f'<figure><img class="hero-img" src="{src}" '
+                f'alt="{html.escape(alt)}" loading="lazy" width="1200" height="675">'
+                f'<figcaption>{html.escape(legenda)}</figcaption></figure>')
     return (f'<figure><div class="hero-art" style="--h:{hue}" role="img" '
             f'aria-label="{html.escape(alt)}"><span class="sun"></span>'
             f'<span class="skyline"></span></div>'
             f'<figcaption>{html.escape(legenda)}</figcaption></figure>')
 
 
-def md_to_html(body, title_to_slug, hue):
+def md_to_html(body, title_to_slug, hue, slug=None):
     lines = body.splitlines()
     out, i, first_para = [], 0, True
     while i < len(lines):
@@ -229,7 +245,7 @@ def md_to_html(body, title_to_slug, hue):
             continue
         m = IMG_RE.search(s)
         if m:
-            out.append(hero_html(m.group(1), m.group(2), hue))
+            out.append(hero_html(m.group(1), m.group(2), hue, slug))
             i += 1
             continue
         if s.startswith("# "):            # H1 já vai no template
@@ -313,8 +329,12 @@ def seal_badge(selo):
     return f'<span class="seal {SEAL_CLASS.get(selo, "seal-confirmed")}">{html.escape(selo)}</span>'
 
 
-def page(title, description, canonical, body_html, og_type="website", jsonld=None):
+def page(title, description, canonical, body_html, og_type="website", jsonld=None,
+         og_image=None):
     ld = f'<script type="application/ld+json">{json.dumps(jsonld)}</script>' if jsonld else ""
+    og_img = (f'<meta property="og:image" content="{SITE_URL}{og_image}">\n'
+              f'<meta name="twitter:image" content="{SITE_URL}{og_image}">'
+              if og_image else "")
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -328,6 +348,7 @@ def page(title, description, canonical, body_html, og_type="website", jsonld=Non
 <meta property="og:title" content="{html.escape(title)}">
 <meta property="og:description" content="{html.escape(description)}">
 <meta property="og:url" content="{SITE_URL}{canonical}">
+{og_img}
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b1226'/%3E%3Ctext x='32' y='44' font-family='Georgia' font-size='36' font-weight='900' fill='%2322d3ee' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
 <style>{CSS}</style>
@@ -368,8 +389,11 @@ def chrome(main_html, brand_as_h1=False):
 
 def card(a):
     hue = CAT_HUE.get(a["categoria"], 187)
+    src = asset_rel(a["slug"])
+    thumb = (f'<img src="{src}" alt="{html.escape(a["titulo_seo"])}" loading="lazy">'
+             if src else "")
     return f"""<article class="card">
-<div class="thumb" style="--h:{hue}">{seal_badge(a['selo'])}</div>
+<div class="thumb" style="--h:{hue}">{thumb}{seal_badge(a['selo'])}</div>
 <div class="body">
 <div><span class="cat">{html.escape(a['categoria'])}</span>
 <span class="meta"> · {fmt_date(a['atualizado'])}</span></div>
@@ -396,11 +420,15 @@ def build():
     if DIST.exists():
         shutil.rmtree(DIST)
     DIST.mkdir(parents=True)
+    if ASSETS.exists():
+        shutil.copytree(ASSETS, DIST / "assets",
+                        ignore=shutil.ignore_patterns("*.png", "*.webp", ".*"))
+        print(f"  assets: {len(list((DIST / 'assets').glob('*.jpg')))} imagens")
 
     # ---- páginas de artigo ----
     for a in articles:
         hue = CAT_HUE.get(a["categoria"], 187)
-        body_html = md_to_html(a["body"], title_to_slug, hue)
+        body_html = md_to_html(a["body"], title_to_slug, hue, a["slug"])
         tags = [t.strip() for t in a.get("etiquetas", "").split(",") if t.strip()]
         tags_html = ('<div class="tags">' + "".join(
             f"<span>{html.escape(t)}</span>" for t in tags) + "</div>") if tags else ""
@@ -433,11 +461,14 @@ def build():
             "articleSection": a["categoria"],
             "keywords": a.get("etiquetas", ""),
         }
+        if asset_rel(a["slug"]):
+            jsonld["image"] = f"{SITE_URL}{asset_rel(a['slug'])}"
         out = DIST / a["slug"]
         out.mkdir()
         (out / "index.html").write_text(page(
             f"{a['titulo_seo']} | {SITE_NAME}", a["excerpt"],
-            f"/{a['slug']}/", chrome(main), og_type="article", jsonld=jsonld),
+            f"/{a['slug']}/", chrome(main), og_type="article", jsonld=jsonld,
+            og_image=asset_rel(a["slug"])),
             encoding="utf-8")
         print(f"  /{a['slug']}/")
 
@@ -457,14 +488,20 @@ def build():
             sections += (f'<section id="{anchor}"><div class="section-head">'
                          f"<h2>{label}</h2></div><div class=\"grid\">"
                          + "".join(card(a) for a in items) + "</div></section>")
+    lead_src = asset_rel(lead["slug"])
+    lead_hero = (
+        f'<div class="lead-hero"><img class="hero-img" src="{lead_src}" '
+        f'alt="{html.escape(lead["titulo_seo"])}" width="1200" height="675">'
+        f'{seal_badge(lead["selo"])}</div>' if lead_src else
+        f'<div class="hero-art" style="--h:{lead_hue}" role="img" '
+        f'aria-label="Leonida skyline at dusk, neon Vice City style illustration">'
+        f'<span class="sun"></span><span class="skyline"></span>'
+        f'<span class="cap">{seal_badge(lead["selo"])}</span></div>')
     home_main = f"""
 <div class="wrap">
 <section class="lead">
 <article class="lead-card">
-<div class="hero-art" style="--h:{lead_hue}" role="img"
- aria-label="Leonida skyline at dusk, neon Vice City style illustration">
-<span class="sun"></span><span class="skyline"></span>
-<span class="cap">{seal_badge(lead['selo'])}</span></div>
+{lead_hero}
 <div class="lead-body">
 <span class="cat">{html.escape(lead['categoria'])}</span>
 <span class="meta"> · Updated {fmt_date(lead['atualizado'])}</span>
@@ -484,7 +521,8 @@ def build():
         f"{SITE_NAME} — GTA 6 News, Guides, Money & Cheats",
         "GTA 6 news, guides, money methods and cheats from Leonida. "
         "Every claim labeled OFFICIAL, CONFIRMED or RUMOR, with sources.",
-        "/", chrome(home_main, brand_as_h1=True)), encoding="utf-8")
+        "/", chrome(home_main, brand_as_h1=True),
+        og_image=asset_rel(lead["slug"])), encoding="utf-8")
     print("  / (home)")
 
     # ---- about ----
