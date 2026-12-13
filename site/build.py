@@ -414,7 +414,9 @@ def build():
         meta.setdefault("selo", "CONFIRMED")
         meta.setdefault("categoria", "News")
         meta.setdefault("atualizado", date.today().isoformat())
+        meta["_file"] = f.name
         articles.append(meta)
+    articles.sort(key=lambda a: (a["atualizado"], a["_file"]), reverse=True)
     title_to_slug = {a["titulo_seo"]: a["slug"] for a in articles}
 
     if DIST.exists():
