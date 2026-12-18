@@ -21,7 +21,7 @@ ASSETS = ROOT / "assets"
 SITE_NAME = "Leonida Daily"
 SITE_TAGLINE = "GTA 6 news, guides, money and cheats — every claim labeled."
 # Troque pelo subdomínio real do Cloudflare Pages (ou domínio próprio) após o 1º deploy.
-SITE_URL = "https://leonida-daily-67f.pages.dev"
+SITE_URL = "https://leonidadaily.online"
 DISCLAIMER = ("Leonida Daily is an unofficial fan site, not affiliated with "
               "Rockstar Games or Take-Two Interactive. GTA and Grand Theft Auto "
               "are trademarks of Take-Two Interactive.")
