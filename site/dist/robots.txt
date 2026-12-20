@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://leonida-daily-67f.pages.dev/sitemap.xml
+Sitemap: https://leonidadaily.online/sitemap.xml

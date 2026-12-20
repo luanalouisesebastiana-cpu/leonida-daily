@@ -342,7 +342,7 @@ def page(title, description, canonical, body_html, og_type="website", jsonld=Non
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(description)}">
-<link rel="canonical" href="{canonical}">
+<link rel="canonical" href="{SITE_URL}{canonical}">
 <meta property="og:site_name" content="{SITE_NAME}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:title" content="{html.escape(title)}">
@@ -356,6 +356,7 @@ def page(title, description, canonical, body_html, og_type="website", jsonld=Non
 </head>
 <body>
 {body_html}
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{&quot;token&quot;: &quot;a956217fec9340b09d5e6ca89927b962&quot;}}'></script>
 </body>
 </html>
 """
