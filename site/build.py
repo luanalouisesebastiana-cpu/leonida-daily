@@ -356,7 +356,6 @@ def page(title, description, canonical, body_html, og_type="website", jsonld=Non
 </head>
 <body>
 {body_html}
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{{&quot;token&quot;: &quot;a956217fec9340b09d5e6ca89927b962&quot;}}'></script>
 </body>
 </html>
 """
